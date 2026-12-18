@@ -150,7 +150,7 @@ y = 9   ##########
 |---|---|---|
 | 1. Тролль | `Catalog.cs`, `Levels.cs` | `Catalog.Troll(int x, int y)` — монстр «Тролль» (`'T'`, 18 HP, атака 5, броня 1, награда 12); строка `Catalog.Troll(4, 5)` в `Levels.CreateMonsters()` |
 | 2. Большое зелье | `Catalog.cs`, `Levels.cs` | `Catalog.BigPotion()` — предмет «Большое зелье» (`Item.Potion`, сила 15, цена 9); строка `Catalog.BigPotion()` в `Levels.CreateGoods()` (товар №3) |
-| 3. Счётчик убитых монстров | | |
+| 3. Счётчик убитых монстров | `Player.cs`, `Combat.cs`, `Renderer.cs` | Свойство `Player.Kills` и метод `Player.AddKill()`; вызов `player.AddKill()` в `Combat.PlayerAttacks` при гибели монстра; добавлен вывод счётчика «Убито» (`player.Kills`) в `Renderer.Status` |
 
 ## Как выполнить
 
